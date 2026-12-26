@@ -1,6 +1,14 @@
-# Awesome-Global-Trade-Management-GTM
+![Awesome Global Trade Management Banner](assets/banner.svg)
 
-## Top Global Trade Management (GTM) Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🌍 Awesome-Global-Trade-Management-GTM
+
+## 🚀 Top Global Trade Management (GTM) Ecosystem
 
 
 
@@ -40,67 +48,24 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
 
+The Global Trade Management (GTM) software market is estimated at **$1.5 billion to $3.1 billion** in 2026 (growing at ~10–12% CAGR), driven by tariff volatility, mandatory e-customs filings, and regulatory mandates like CBAM. The sector is **moderately concentrated at the enterprise tier**—where major suites (SAP, E2open, Descartes, Thomson Reuters) hold ~55–60% of revenue due to high ERP switching costs—while remaining **highly fragmented across SMEs and regional customs-brokerage niches**.
 
+## 🏢 SaaS/Hosted Platforms
 
-- **[SAP Global Trade Services (SAP GTS)](https://sap.com)**  
-
-  Enterprise global trade compliance and customs management suite automating import/export declarations, sanctioned-party list screening, export license determination, and preference/FTA processing.
-
-
-
-- **[E2open (including Amber Road)](https://e2open.com)**  
-
-  Cloud supply-chain and Global Trade Management platform uniting global trade content across 230+ countries, restricted-party screening, duty drawback, FTA management, and ocean/air visibility.
-
-
-
-- **[Descartes Systems Group (Descartes Visual Compliance & Customs)](https://descartes.com)**  
-
-  Global logistics and trade compliance cloud offering denied-party screening, customs manifest filing (ACE, ICS2, ACI), tariff classification, and global trade intelligence.
-
-
-
-- **[Thomson Reuters ONESOURCE Global Trade (including Integration Point)](https://thomsonreuters.com)**  
-
-  Cloud global trade automation suite managing import/export compliance, Foreign-Trade Zones (FTZ), Free Trade Agreement qualification, and automated duty/tax calculation.
-
-
-
-- **[QAD Precision (Global Trade & Transportation Execution)](https://qad.com)**  
-
-  Enterprise global trade management and multi-carrier shipping platform automating export documentation, denied-party screening, landed-cost estimation, and parcel/freight execution.
-
-
-
-- **[Flexport](https://flexport.com)**  
-
-  Technology-driven global freight forwarding, customs brokerage, and trade management platform providing SKU-level shipment visibility, tariff classification, and trade finance.
-
-
-
-- **[project44](https://project44.com)**  
-
-  Supply-chain visibility platform delivering real-time predictive tracking across ocean, air, rail, and over-the-road cross-border freight, port congestion, and customs milestones.
-
-
-
-- **[Livingston International](https://livingstonintl.com)**  
-
-  Customs brokerage and global trade consulting platform offering digital customs clearance, tariff classification, trade compliance audits, and international freight forwarding.
-
-
-
-- **[Kuehne+Nagel (myKN) & Expeditors](https://kuehne-nagel.com)**  
-
-  Global freight forwarding and customs management portals providing end-to-end ocean/air cargo tracking, electronic customs filing, and carbon-emissions reporting.
-
-
-
-- **[Avalara Cross-Border (HS Classification & Landed Cost)](https://avalara.com)**  
-
-  Cloud tax and cross-border compliance API automating real-time HS tariff code classification, customs duties, import VAT/GST, and landed-cost calculation at checkout.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[SAP Global Trade Services (SAP GTS)](https://sap.com)** | Enterprise global trade compliance and customs management suite automating import/export declarations, sanctioned-party list screening, export license determination, and preference/FTA processing. | Partner-hosted managed cloud starts around **€2,500+/month**; enterprise FUE/user licensing via quote | No self-serve free trial for GTS; free introductory educational courses via SAP Learning Hub (no live ERP/GTS sandbox) | ~$36B+ annual revenue (SAP SE) |
+| **[Kuehne+Nagel (myKN) & Expeditors](https://kuehne-nagel.com)** | Global freight forwarding and customs management portals providing end-to-end ocean/air cargo tracking, electronic customs filing, and carbon-emissions reporting. | **$0** platform access fee; pay per-shipment spot market or contracted freight/customs rates | **Free forever** portal registration & instant spot-rate quoting on myKN (no subscription fee; pay only for booked shipments) | ~$29B–$32B annual revenue (CHF 24.5B; Kuehne+Nagel) |
+| **[Thomson Reuters ONESOURCE Global Trade](https://thomsonreuters.com)** | Cloud global trade automation suite managing import/export compliance, Foreign-Trade Zones (FTZ), Free Trade Agreement qualification, and automated duty/tax calculation. | Enterprise module-based subscription via quote (typically **five-figure+ annual contracts** per module/entity) | **30-day free trial** available for select regional Trade Lane Analyzer / analytical tools; custom demo only for full suite | ~$8.0B TTM revenue ($7.48B FY25) |
+| **[Flexport](https://flexport.com)** | Technology-driven global freight forwarding, customs brokerage, and trade management platform providing SKU-level shipment visibility, tariff classification, and trade finance. | **$0** base software fee; monetized via per-shipment freight/customs fees & fulfillment storage minimums | No ongoing free trial for core freight software; targeted promotional **Flexport+ membership trials** for qualifying US accounts | ~$2.1B annual revenue ($3.8B private valuation) |
+| **[Livingston International](https://livingstonintl.com)** | Customs brokerage and global trade consulting platform offering digital customs clearance, tariff classification, trade compliance audits, and international freight forwarding. | Per-entry customs brokerage & consulting fees (preliminary estimates via online **Brokerage Calculator**; quote for volume) | No self-serve free trial; free preliminary **online Brokerage Calculator** estimates for US/Canada entries | ~$1.0B–$1.3B annual revenue |
+| **[Avalara Cross-Border](https://avalara.com)** | Cloud tax and cross-border compliance API automating real-time HS tariff code classification, customs duties, import VAT/GST, and landed-cost calculation at checkout. | Core compliance starts around **$79/month per state**; Cross-Border quoted by transaction volume & jurisdictions | **90-day free trial** (no credit card required), capped at **1,000 total transactions** and **5 orders/invoices per minute** across 200+ countries | ~$789M+ annual revenue ($8.4B acquisition valuation) |
+| **[Descartes Systems Group (Visual Compliance & Customs)](https://descartes.com)** | Global logistics and trade compliance cloud offering denied-party screening, customs manifest filing (ACE, ICS2, ACI), tariff classification, and global trade intelligence. | Starts at **~$2,000–$5,000/year** for single-user low-volume tiers; **~$20,000/year** typical mid-market (50k screenings) | No self-serve free trial; scheduled **live personalized demos** and compliance walkthroughs | $729.0M annual revenue (FY26) |
+| **[E2open (including Amber Road)](https://e2open.com)** | Cloud supply-chain and Global Trade Management platform uniting global trade content across 230+ countries, restricted-party screening, duty drawback, FTA management, and ocean/air visibility. | Carrier connectivity tiers start at **$549–$18,000+/year**; Amber Road enterprise GTM suite via custom quote | **Free forever** basic carrier Web Connect tier (for basic load volume connectivity); enterprise GTM requires sales demo | ~$600M annual revenue |
+| **[QAD Precision (Global Trade & Transportation Execution)](https://qad.com)** | Enterprise global trade management and multi-carrier shipping platform automating export documentation, denied-party screening, landed-cost estimation, and parcel/freight execution. | Enterprise cloud subscriptions start around **$150–$250+ per user/month** plus implementation fees | No free trial or free plan; formal **sales-led software demonstration** and scoping required | ~$400M–$450M est. annual revenue ($2.0B acquisition valuation) |
+| **[project44](https://project44.com)** | Supply-chain visibility platform delivering real-time predictive tracking across ocean, air, rail, and over-the-road cross-border freight, port congestion, and customs milestones. | Auxiliary modules start around **$500/user/month**; full Movement enterprise suite quoted by shipment volume | **Free forever** carrier network onboarding & public **Tariff Simulator** web tool; no free trial for core enterprise Movement platform | ~$200M+ est. annual revenue ($2.7B valuation) |
 
 
 
